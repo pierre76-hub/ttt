@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: rgb(74, 190, 194);
+    padding: 40px;
+    width: 300px;
+    text-align: center;
+}
+
+.circle-container {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    margin: 0 auto 30px;
+}
+
+svg {
+    transform: rotate(-90deg);
+}
+
+circle {
+    fill: none;
+    stroke-width: 15;
+}
+
+.bg {
+    stroke: #e6e6e6;
+}
+
+.progress {
+    stroke: #7ff0da;
+    stroke-dasharray: 628;
+    stroke-dashoffset: 628;
+    transition: stroke-dashoffset 0.1s linear;
+}
+
+#time {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.start { background: #eaff8f; }
+.stop { background: #dcf5a0; }
+.reset { background: #d6df8a; }

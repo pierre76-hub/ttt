@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Circular Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h3>STOPWATCH</h3>
+
+    <!-- Circular Stopwatch -->
+    <div class="circle-container">
+        <svg width="220" height="220">
+            <circle class="bg"
+                cx="110" cy="110" r="100" />
+            <circle class="progress"
+                cx="110" cy="110" r="100" />
+        </svg>
+        <div id="time">00:00</div>
+    </div>
+
+    <!-- Buttons -->
+    <button class="btn start" onclick="start()">START</button>
+    <button class="btn stop" onclick="stop()">STOP</button>
+    <button class="btn reset" onclick="reset()">RESET</button>
+
+</div>
+
+<script src="java.js"></script>
+</body>
+</html>
